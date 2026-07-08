@@ -1,10 +1,10 @@
 import sqlite3
 sqlite3.connect('marksheet.db',timeout=10)
 con=sqlite3.connect('marksheet.db')
-'''
+
 cursor=con.cursor()
 cursor.execute('create table exam(Id int primary key,name text,age int,gender text)')
-'''
+
 
 def insert(Id,name,age,gender):
     qry="insert into exam(Id,name,age,gender) values(?,?,?,?)"
